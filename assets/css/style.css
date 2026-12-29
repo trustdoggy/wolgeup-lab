@@ -898,3 +898,45 @@ ul, ol { margin: 0; padding: 0; }
   .site-header .brand-text { display: none; }
   .site-nav a { padding: 7px 9px; font-size: 14px; }
 }
+
+/* ---------- Language switch (EN ↔ KR) & English section (/en/) ---------- */
+.site-nav a.lang-switch {
+  margin-left: 6px;
+  padding: 6px 11px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .06em;
+  line-height: 1.25;
+}
+.site-nav a.lang-switch:hover,
+.site-nav a.lang-switch[aria-current="page"] {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.calc-callout-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.en-book-cta p { font-size: 15px; line-height: 1.68; color: var(--text-2); }
+.en-book-cta .cta-actions .btn-gold { font-size: 16px; padding: 14px 22px; }
+.en-sources p { margin: 0; }
+
+/* English text: break words normally instead of Korean keep-all */
+html[lang="en"] body { word-break: normal; letter-spacing: 0; }
+html[lang="en"] .card-title,
+html[lang="en"] .post-header h1,
+html[lang="en"] .section-title { letter-spacing: -0.025em; }
+
+@media (max-width: 760px) {
+  .calc-callout-links { width: 100%; }
+  .site-nav a.lang-switch { margin-left: 2px; padding: 6px 9px; font-size: 12.5px; }
+}
+@media (max-width: 430px) {
+  .site-nav a.lang-switch { padding: 6px 7px; }
+}

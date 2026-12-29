@@ -2,6 +2,9 @@
 (function () {
   "use strict";
 
+  /* English pages (/en/) share the same script; a few labels switch to English */
+  var isEn = (document.documentElement.lang || "").toLowerCase().indexOf("en") === 0;
+
   /* ---------- Theme toggle (persisted) ---------- */
   var STORAGE_KEY = "mlab-theme";
   var root = document.documentElement;
@@ -16,8 +19,11 @@
   function syncToggleLabel() {
     if (!toggle) return;
     var next = currentTheme() === "dark" ? "라이트" : "다크";
-    toggle.setAttribute("aria-label", next + " 모드로 전환");
-    toggle.setAttribute("title", next + " 모드로 전환");
+    var label = isEn
+      ? "Switch to " + (currentTheme() === "dark" ? "light" : "dark") + " mode"
+      : next + " 모드로 전환";
+    toggle.setAttribute("aria-label", label);
+    toggle.setAttribute("title", label);
   }
 
   if (toggle) {
@@ -73,7 +79,11 @@
       });
 
       if (countEl) {
-        if (activeCategory === "all" && !query) {
+        if (isEn) {
+          countEl.innerHTML = (activeCategory === "all" && !query)
+            ? "All <strong>" + visible + "</strong> guides"
+            : "<strong>" + visible + "</strong> guides shown";
+        } else if (activeCategory === "all" && !query) {
           countEl.innerHTML = "전체 <strong>" + visible + "</strong>편";
         } else {
           countEl.innerHTML = "<strong>" + visible + "</strong>편 표시";
@@ -86,7 +96,7 @@
         if (activeCategory !== "all") p.set("cat", activeCategory);
         if (query) p.set("q", query);
         var qs = p.toString();
-        window.history.replaceState(null, "", window.location.pathname + (qs ? "?" + qs : "") + "#posts");
+        window.history.replaceState(null, "", window.location.pathname + (qs ? "?" + qs : "") + (isEn ? "#guides" : "#posts"));
       }
     }
 
