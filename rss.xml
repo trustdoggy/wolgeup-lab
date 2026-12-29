@@ -6,12 +6,36 @@
     <atom:link href="https://trustdoggy.github.io/wolgeup-lab/rss.xml" rel="self" type="application/rss+xml"/>
     <description>연말정산·월세 세액공제·건강보험료·부업 세금·ISA·연금저축·IRP까지, 직장인이 월급 밖에서 마주치는 제도를 공개된 1차 출처와 기준일로 정리하는 블로그.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0900</lastBuildDate>
     <image>
       <url>https://trustdoggy.github.io/wolgeup-lab/assets/img/og-default.png</url>
       <title>월급 밖 연구소</title>
       <link>https://trustdoggy.github.io/wolgeup-lab/</link>
     </image>
+    <item>
+      <title>2027년 프리랜서·N잡러 종합소득세 가이드 — 3.3%→2.2% 원천징수·단순경비율·5월 신고 체크리스트</title>
+      <link>https://trustdoggy.github.io/wolgeup-lab/posts/post_23.html</link>
+      <guid isPermaLink="true">https://trustdoggy.github.io/wolgeup-lab/posts/post_23.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+      <category>부업·세금</category>
+      <description>2027년 1월 1일 지급분부터 프리랜서 등 인적용역 사업소득 원천징수가 3.3%에서 2.2%로 낮아지지만, 5월 종합소득세 신고 의무와 최종 세액은 그대로입니다. 2026년 귀속 종합소득세는 2027년 5월 1~31일에 신고하고, 3.3%로 미리 낸 세금은 이때 정산합니다. 단순경비율 기준(인적용역 3,600만 원)과 세율표, 직장인 부업 합산 예시, 홈택스 신고 체크리스트를 정리했습니다. (기준일 2026-12-30)</description>
+    </item>
+    <item>
+      <title>2027년 전세·월세 지원 총정리 — 버팀목·청년전용·청년월세·보증금 보호 체크리스트</title>
+      <link>https://trustdoggy.github.io/wolgeup-lab/posts/post_22.html</link>
+      <guid isPermaLink="true">https://trustdoggy.github.io/wolgeup-lab/posts/post_22.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+      <category>2027 달라지는 것</category>
+      <description>2027년 1월 1일 접수분부터 주택도시기금 전월세자금 순자산 기준이 3억 4,500만 원에서 3억 7,400만 원으로 오르고, 청년 버팀목 전세대출은 만 39세·보증금 4억 원으로 넓어집니다. 청년월세 특별지원은 소득기준이 기준중위소득 100%(1인 월 274만 원)로 올라갑니다. 버팀목·청년전용 대출 조건과 HUG 전세반환보증·임대차 신고·확정일자까지 보증금 보호 체크리스트로 정리했습니다. (기준일 2026-12-30)</description>
+    </item>
+    <item>
+      <title>2027년 달라지는 제도 총정리 — 직장인·청년·N잡러 핵심 10가지</title>
+      <link>https://trustdoggy.github.io/wolgeup-lab/posts/post_21.html</link>
+      <guid isPermaLink="true">https://trustdoggy.github.io/wolgeup-lab/posts/post_21.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+      <category>2027 달라지는 것</category>
+      <description>2027년 1월 1일부터 최저임금 10,700원, 국민연금 10%, 장기요양 13.90%, 인적용역 원천징수 2.2%, 월세 세액공제 1,400만 원, 청년미래적금 3차, 카드 소득공제 개편이 한꺼번에 시작됩니다. 고용보험 소득기반 전환과 실업급여 2.0%처럼 시행령 공포 여부를 확인해야 할 항목도 있습니다. 2026년 12월 30일 기준 1차 출처로 확인한 숫자만 골라 직장인·청년·N잡러에게 걸리는 핵심 10가지로 정리했습니다. (기준일 2026-12-30)</description>
+    </item>
     <item>
       <title>2027년 청년도약계좌·청년미래적금·청년주택드림청약 비교 — 갈아타기 기준</title>
       <link>https://trustdoggy.github.io/wolgeup-lab/posts/post_20.html</link>
