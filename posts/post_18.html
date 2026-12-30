@@ -27,7 +27,7 @@
   <meta name="twitter:description" content="2026년 귀속 연말정산 간소화 서비스가 2027년 1월 15일(금) 개통할 예정입니다. 올해는 국민성장펀드 납입액이 더해져 46종의 공제자료가 열리고, 일괄제공 동의는 1월 19일(화)까지, 조회되지 않는 의료비 신고센터는 1월 15일~17일 운영됩니다. 간소화만 믿으면 빠지는 안경·보청기·월세·기부금·취학 전 학원비까지, 놓치면 손해 보는 12가지를 홈택스 확인 순서와 함께 정리했습니다. (기준일 2026-12-29)">
   <meta name="twitter:image" content="https://trustdoggy.github.io/wolgeup-lab/assets/img/og-default.png">
   <script>(function(){try{var t=localStorage.getItem('mlab-theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261230">
   <meta name="google-site-verification" content="4wPekOCECO5GsYiS_06YfCQ1KUScoghZmuY3L2UYrt0">
   
   <script type="application/ld+json">
@@ -113,7 +113,7 @@
   <meta name="twitter:data2" content="7분">
 
 </head>
-<body class="page-post">
+<body class="page-post" data-root="../">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
   <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
   <header class="site-header">
@@ -130,6 +130,11 @@
       <nav class="site-nav" aria-label="주요 메뉴">
         <a href="../index.html#posts" aria-current="page">글</a><a href="../tools.html">계산기</a><a href="../ebook.html">전자책</a><a href="../about.html">소개</a><a class="lang-switch" href="../en/index.html" hreflang="en" lang="en" aria-label="English guides">EN</a>
       </nav>
+      <button class="site-search-btn" id="searchOpen" type="button" aria-label="사이트 통합 검색" aria-haspopup="dialog" aria-controls="siteSearch" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="site-search-label">검색</span>
+        <kbd class="site-search-kbd" aria-hidden="true">/</kbd>
+      </button>
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="다크 모드로 전환" title="다크 모드로 전환">
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -148,12 +153,14 @@
           <li aria-current="page">2027년 1월 연말정산 간소화 서비스 오픈 체크리스트</li>
         </ol>
       </nav>
-      <span class="badge">연말정산</span>
+      <div class="post-badges">
+        <span class="badge">연말정산</span>
+        <span class="read-time-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>약 7분 읽기</span>
+      </div>
       <h1 style="margin-top:14px">2027년 1월 연말정산 간소화 서비스 오픈 체크리스트 — 놓치면 손해 보는 12가지</h1>
       <p class="post-lead">2026년 귀속 연말정산 간소화 서비스가 2027년 1월 15일(금) 개통할 예정입니다. 올해는 국민성장펀드 납입액이 더해져 46종의 공제자료가 열리고, 일괄제공 동의는 1월 19일(화)까지, 조회되지 않는 의료비 신고센터는 1월 15일~17일 운영됩니다. 간소화만 믿으면 빠지는 안경·보청기·월세·기부금·취학 전 학원비까지, 놓치면 손해 보는 12가지를 홈택스 확인 순서와 함께 정리했습니다. (기준일 2026-12-29)</p>
       <div class="post-meta">
         <span class="meta-item">기준일 2026-12-29</span><span class="dot"></span>
-        <span class="meta-item">약 7분 분량</span><span class="dot"></span>
         <span class="meta-item">3,298자</span><span class="dot"></span>
         <span class="meta-item">NO. 18</span>
       </div>
@@ -163,8 +170,8 @@
   <div class="container">
     <div class="post-layout">
       <article class="article" id="article">
-      <details class="toc-mobile">
-        <summary>목차 보기</summary>
+      <details class="toc-mobile" id="toc">
+        <summary><span class="toc-mobile-label">이 글 목차</span><span class="toc-mobile-meta">소제목 5개</span></summary>
         <nav aria-label="글 목차"><ul class="toc-list"><li><a href="#1-2027년-1월-연말정산-달력-꼭-봐야-할-날짜">1. 2027년 1월 연말정산 달력 — 꼭 봐야 할 날짜</a></li><li><a href="#2-홈택스-확인-순서-5단계">2. 홈택스 확인 순서 5단계</a></li><li><a href="#3-놓치면-손해-보는-12가지">3. 놓치면 손해 보는 12가지</a></li><li><a href="#4-자주-하는-실수-국세청이-꼽은-사례">4. 자주 하는 실수 — 국세청이 꼽은 사례</a></li><li><a href="#5-제출-전-체크리스트">5. 제출 전 체크리스트</a></li></ul></nav>
       </details>
         <div class="article-body" id="articleBody">
@@ -228,13 +235,13 @@
         <strong>면책 및 AI 고지</strong> — 이 글은 2026-12-29 기준으로 국세청·보건복지부·국민건강보험공단·금융위원회·국토교통부 등 공개된 1차 자료를 바탕으로 AI 작성 보조와 사람의 검수를 거쳐 작성했습니다. 세무·법률 자문이 아니며, 실제 신고·신청 전에는 국세청 홈택스와 세무 전문가의 확인이 필요합니다.
       </aside>
       <nav class="post-nav" aria-label="이전 글·다음 글"><a class="prev" href="post_17.html"><span class="nav-dir">← 이전 글</span><span class="nav-title">2027년 모두의 카드(K-패스)·온누리상품권·생활비 절약 제도 총정리</span></a><a class="next" href="post_19.html"><span class="nav-dir">다음 글 →</span><span class="nav-title">2027년 4대보험 요율 총정리 — 국민연금 10%·건보 7.19%·고용보험·산재보험 (직장인 vs 지역가입자)</span></a></nav>
-      <section class="related" aria-label="관련 글">
-        <h2>함께 읽으면 좋은 글</h2>
-        <div class="related-grid"><a class="related-card" href="post_02.html"><span class="badge">연말정산</span><strong>월세 세액공제 2026년 귀속 총정리 — 총급여 8천만 원 이하라면 최대 170만 원</strong><span class="meta">약 5분 · 2026-12-28</span></a><a class="related-card" href="post_01.html"><span class="badge">연말정산</span><strong>2026년 귀속 연말정산 달라지는 점 9가지 (2027년 개정과 헷갈리지 않기)</strong><span class="meta">약 5분 · 2026-12-28</span></a></div>
+      <section class="related" aria-label="다음에 함께 보면 좋은 글">
+        <h2>다음에 함께 보면 좋은 글</h2>
+        <div class="related-grid"><a class="related-card" href="post_01.html"><span class="badge">연말정산</span><strong>2026년 귀속 연말정산 달라지는 점 9가지 (2027년 개정과 헷갈리지 않기)</strong><span class="related-excerpt">2027년 1~2월 연말정산은 2026년에 받은 급여를 정산하는 &#x27;2026년 귀속&#x27;입니다. 2026년 12월 22일 공포된 세법 개정(월세 한도 1,400만 원 등)은 2…</span><span class="meta">약 5분 읽기 · 2026-12-28</span></a><a class="related-card" href="post_02.html"><span class="badge">연말정산</span><strong>월세 세액공제 2026년 귀속 총정리 — 총급여 8천만 원 이하라면 최대 170만 원</strong><span class="related-excerpt">2026년 귀속 연말정산에서 월세 세액공제는 총급여 8천만 원 이하 무주택 세대주가 낸 월세의 15%(5,500만 원 이하 17%), 연 1,000만 원 한도로 받습니다.…</span><span class="meta">약 5분 읽기 · 2026-12-28</span></a><a class="related-card" href="post_12.html"><span class="badge">2027 달라지는 것</span><strong>2027년 월세 세액공제 1,400만 원 — 2028년 초 연말정산 기준 계산표</strong><span class="related-excerpt">월세 세액공제 한도가 2027년 1월 1일 이후 낸 월세부터 연 1,000만 원에서 1,400만 원으로 오릅니다. 이 변경은 2028년 초 연말정산(2027년 귀속)부터…</span><span class="meta">약 6분 읽기 · 2026-12-29</span></a></div>
       </section>
       </article>
     <aside class="toc-desktop" aria-label="글 목차">
-      <div class="toc-title">목차</div>
+      <div class="toc-title">이 글 목차 <span class="toc-title-sub">TOC</span></div>
       <nav><ul class="toc-list"><li><a href="#1-2027년-1월-연말정산-달력-꼭-봐야-할-날짜">1. 2027년 1월 연말정산 달력 — 꼭 봐야 할 날짜</a></li><li><a href="#2-홈택스-확인-순서-5단계">2. 홈택스 확인 순서 5단계</a></li><li><a href="#3-놓치면-손해-보는-12가지">3. 놓치면 손해 보는 12가지</a></li><li><a href="#4-자주-하는-실수-국세청이-꼽은-사례">4. 자주 하는 실수 — 국세청이 꼽은 사례</a></li><li><a href="#5-제출-전-체크리스트">5. 제출 전 체크리스트</a></li></ul></nav>
     </aside>
     </div>
@@ -274,6 +281,40 @@
       <span>이 사이트의 글은 AI 작성 보조와 사람의 검수를 거쳐 작성됩니다.</span>
     </div>
   </footer>
-  <script src="../assets/js/site.js" defer></script>
+  <div class="search-overlay" id="siteSearch" hidden>
+    <div class="search-dialog" role="dialog" aria-modal="true" aria-labelledby="siteSearchTitle">
+      <h2 class="sr-only" id="siteSearchTitle">사이트 통합 검색</h2>
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input class="search-field-input" id="siteSearchInput" type="search" placeholder="제목·키워드로 찾기 — 월세, 건보료, 연말정산…" aria-label="검색어 입력" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" id="searchClose" type="button" aria-label="검색 닫기"><span class="search-close-kbd" aria-hidden="true">Esc</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <p class="search-status" id="siteSearchStatus" aria-live="polite"></p>
+      <div class="search-results" id="siteSearchResults" role="listbox" aria-label="검색 결과" hidden></div>
+      <div class="search-empty" id="siteSearchEmpty" hidden>
+        <strong>검색 결과가 없어요.</strong>
+        <p>다른 검색어로 찾아보거나, 아래 추천 검색어를 눌러 보세요.</p>
+      </div>
+      <div class="search-suggest" id="siteSearchSuggest">
+        <span class="search-suggest-label" id="siteSearchSuggestLabel">자주 찾는 검색어</span>
+        <div class="search-chips">
+          <button class="search-chip" type="button" data-q="연말정산">연말정산</button>
+          <button class="search-chip" type="button" data-q="월세">월세</button>
+          <button class="search-chip" type="button" data-q="전세">전세</button>
+          <button class="search-chip" type="button" data-q="건보료">건보료</button>
+          <button class="search-chip" type="button" data-q="N잡">N잡</button>
+          <button class="search-chip" type="button" data-q="청년적금">청년적금</button>
+          <button class="search-chip" type="button" data-q="4대보험">4대보험</button>
+          <button class="search-chip" type="button" data-q="퇴직연금">퇴직연금</button>
+        </div>
+      </div>
+      <div class="search-foot" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> 이동</span><span><kbd>Enter</kbd> 열기</span><span><kbd>Esc</kbd> 닫기</span></div>
+    </div>
+  </div>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="맨 위로" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    <span class="back-to-top-text">맨 위로</span>
+  </button>
+  <script src="../assets/js/site.js?v=20261230" defer></script>
 </body>
 </html>

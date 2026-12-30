@@ -27,7 +27,7 @@
   <meta name="twitter:description" content="Plain-English 2027 guides for foreign employees in Korea — year-end tax settlement, the 21% flat tax, health insurance and the KRW 20 million rule, rent tax credit, side income, E-7 and E-2 visas, severance, ISA and IRP. Fact-checked against Korean primary sources.">
   <meta name="twitter:image" content="https://trustdoggy.github.io/wolgeup-lab/assets/img/og-default.png">
   <script>(function(){try{var t=localStorage.getItem('mlab-theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261230">
   <meta name="google-site-verification" content="4wPekOCECO5GsYiS_06YfCQ1KUScoghZmuY3L2UYrt0">
   
   <script type="application/ld+json">
@@ -124,7 +124,7 @@
   </script>
 
 </head>
-<body class="page-home page-en">
+<body class="page-home page-en" data-root="../">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
   <header class="site-header">
@@ -141,6 +141,11 @@
       <nav class="site-nav" aria-label="Main menu">
         <a href="../en/index.html#guides" aria-current="page">Guides</a><a href="../tools.html">Calculators</a><a class="lang-switch" href="../index.html" hreflang="ko" lang="ko" aria-label="Korean site">KR</a>
       </nav>
+      <button class="site-search-btn" id="searchOpen" type="button" aria-label="Search guides, calculators and ebooks" aria-haspopup="dialog" aria-controls="siteSearch" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="site-search-label">Search</span>
+        <kbd class="site-search-kbd" aria-hidden="true">/</kbd>
+      </button>
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -193,15 +198,12 @@
         </div>
       </div>
 
-      <div class="toolbar" role="search">
-        <div class="search-box">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input class="search-input" id="postSearch" type="search" placeholder="Search: flat tax, rent credit, E-7, pension…" aria-label="Search guides" autocomplete="off">
-        </div>
+      <div class="toolbar" aria-label="Category filter">
         <div class="filter-row">
-          <div class="chips" role="group" aria-label="Category filter"><button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All</button><button class="chip" type="button" data-filter="Year-End Settlement" aria-pressed="false">Year-End Settlement</button><button class="chip" type="button" data-filter="Salary &amp; Insurance" aria-pressed="false">Salary &amp; Insurance</button><button class="chip" type="button" data-filter="Tax &amp; Side Income" aria-pressed="false">Tax &amp; Side Income</button><button class="chip" type="button" data-filter="Pension &amp; Savings" aria-pressed="false">Pension &amp; Savings</button><button class="chip" type="button" data-filter="Visa &amp; Residency" aria-pressed="false">Visa &amp; Residency</button></div>
+          <div class="chips" role="group" aria-label="Category filter"><button class="chip is-active" type="button" data-filter="all" aria-pressed="true" aria-label="All, 10 guides">All <span class="chip-count">10</span></button><button class="chip" type="button" data-filter="Year-End Settlement" aria-pressed="false" aria-label="Year-End Settlement, 2 guides">Year-End Settlement <span class="chip-count">2</span></button><button class="chip" type="button" data-filter="Salary &amp; Insurance" aria-pressed="false" aria-label="Salary &amp; Insurance, 2 guides">Salary &amp; Insurance <span class="chip-count">2</span></button><button class="chip" type="button" data-filter="Tax &amp; Side Income" aria-pressed="false" aria-label="Tax &amp; Side Income, 2 guides">Tax &amp; Side Income <span class="chip-count">2</span></button><button class="chip" type="button" data-filter="Pension &amp; Savings" aria-pressed="false" aria-label="Pension &amp; Savings, 2 guides">Pension &amp; Savings <span class="chip-count">2</span></button><button class="chip" type="button" data-filter="Visa &amp; Residency" aria-pressed="false" aria-label="Visa &amp; Residency, 2 guides">Visa &amp; Residency <span class="chip-count">2</span></button></div>
           <span class="result-count" id="resultCount" aria-live="polite">All <strong>10</strong> guides</span>
         </div>
+        <p class="toolbar-hint">Looking for something specific? Press <kbd>/</kbd> or use <button class="link-btn" type="button" data-search-open>Search</button> to look through every guide, calculator and ebook.</p>
       </div>
 
       <div class="post-grid" id="postGrid">
@@ -435,6 +437,40 @@
       <span>Guides are written with AI assistance and human review. General information only.</span>
     </div>
   </footer>
-  <script src="../assets/js/site.js" defer></script>
+  <div class="search-overlay" id="siteSearch" hidden>
+    <div class="search-dialog" role="dialog" aria-modal="true" aria-labelledby="siteSearchTitle">
+      <h2 class="sr-only" id="siteSearchTitle">Site search</h2>
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input class="search-field-input" id="siteSearchInput" type="search" placeholder="Search — rent credit, flat tax, E-7, pension…" aria-label="Search query" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" id="searchClose" type="button" aria-label="Close search"><span class="search-close-kbd" aria-hidden="true">Esc</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <p class="search-status" id="siteSearchStatus" aria-live="polite"></p>
+      <div class="search-results" id="siteSearchResults" role="listbox" aria-label="Search results" hidden></div>
+      <div class="search-empty" id="siteSearchEmpty" hidden>
+        <strong>No results found.</strong>
+        <p>Try another keyword or tap one of the suggestions below.</p>
+      </div>
+      <div class="search-suggest" id="siteSearchSuggest">
+        <span class="search-suggest-label" id="siteSearchSuggestLabel">Popular searches</span>
+        <div class="search-chips">
+          <button class="search-chip" type="button" data-q="year-end settlement">year-end settlement</button>
+          <button class="search-chip" type="button" data-q="rent credit">rent credit</button>
+          <button class="search-chip" type="button" data-q="flat tax">flat tax</button>
+          <button class="search-chip" type="button" data-q="health insurance">health insurance</button>
+          <button class="search-chip" type="button" data-q="E-7">E-7</button>
+          <button class="search-chip" type="button" data-q="pension">pension</button>
+          <button class="search-chip" type="button" data-q="severance">severance</button>
+          <button class="search-chip" type="button" data-q="side income">side income</button>
+        </div>
+      </div>
+      <div class="search-foot" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+    </div>
+  </div>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    <span class="back-to-top-text">Top</span>
+  </button>
+  <script src="../assets/js/site.js?v=20261230" defer></script>
 </body>
 </html>

@@ -27,7 +27,7 @@
   <meta name="twitter:description" content="연말정산·월세 세액공제·건강보험료·부업 세금·ISA·연금저축·IRP까지, 직장인이 월급 밖에서 마주치는 제도를 공개된 1차 출처와 기준일로 정리하는 블로그.">
   <meta name="twitter:image" content="https://trustdoggy.github.io/wolgeup-lab/assets/img/og-default.png">
   <script>(function(){try{var t=localStorage.getItem('mlab-theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261230">
   <meta name="google-site-verification" content="4wPekOCECO5GsYiS_06YfCQ1KUScoghZmuY3L2UYrt0">
   
   <script type="application/ld+json">
@@ -39,7 +39,15 @@
     "alternateName": "SALARY LAB",
     "url": "https://trustdoggy.github.io/wolgeup-lab/",
     "description": "연말정산·월세 세액공제·건강보험료·부업 세금·ISA·연금저축·IRP까지, 직장인이 월급 밖에서 마주치는 제도를 공개된 1차 출처와 기준일로 정리하는 블로그.",
-    "inLanguage": "ko-KR"
+    "inLanguage": "ko-KR",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://trustdoggy.github.io/wolgeup-lab/index.html?q={search_term_string}"
+      },
+      "query-input": "required name=search_term_string"
+    }
   },
   {
     "@context": "https://schema.org",
@@ -210,7 +218,7 @@
   </script>
 
 </head>
-<body class="page-home">
+<body class="page-home" data-root="">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
   <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
   <header class="site-header">
@@ -227,6 +235,11 @@
       <nav class="site-nav" aria-label="주요 메뉴">
         <a href="index.html#posts" aria-current="page">글</a><a href="tools.html">계산기</a><a href="ebook.html">전자책</a><a href="about.html">소개</a><a class="lang-switch" href="en/index.html" hreflang="en" lang="en" aria-label="English guides">EN</a>
       </nav>
+      <button class="site-search-btn" id="searchOpen" type="button" aria-label="사이트 통합 검색" aria-haspopup="dialog" aria-controls="siteSearch" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="site-search-label">검색</span>
+        <kbd class="site-search-kbd" aria-hidden="true">/</kbd>
+      </button>
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="다크 모드로 전환" title="다크 모드로 전환">
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -252,23 +265,79 @@
     </div>
   </section>
 
+  <section class="section quickstart" id="quickstart" aria-labelledby="quickstartTitle">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Start here</div>
+          <h2 class="section-title" id="quickstartTitle">상황별 빠른 시작</h2>
+          <p class="section-desc">지금 겪는 일에 맞춰 바로 읽어 보세요. 전체 26편은 아래 글 목록에서 카테고리로 골라 볼 수 있습니다.</p>
+        </div>
+        <button class="btn btn-ghost btn-sm" type="button" data-search-open aria-label="통합 검색 열기">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          통합 검색 <kbd>/</kbd>
+        </button>
+      </div>
+      <div class="quick-grid">
+      <a class="quick-card" href="?cat=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0#posts">
+        <span class="quick-num" aria-hidden="true">01</span>
+        <span class="quick-kicker">환급</span>
+        <strong class="quick-title">연말정산·환급 챙기기</strong>
+        <span class="quick-desc">2026년 귀속 달라지는 점 9가지 · 간소화 서비스 체크리스트 · 월세 세액공제</span>
+        <em class="quick-cta">연말정산 글 3편 모아보기 →</em>
+      </a>
+      <a class="quick-card" href="posts/post_22.html">
+        <span class="quick-num" aria-hidden="true">02</span>
+        <span class="quick-kicker">주거</span>
+        <strong class="quick-title">월세·전세 보증금 지키기</strong>
+        <span class="quick-desc">버팀목 전세대출 · 청년월세 · 전세보증금 반환보증 · 확정일자까지</span>
+        <em class="quick-cta">전세·월세 지원 총정리 →</em>
+      </a>
+      <a class="quick-card" href="posts/post_23.html">
+        <span class="quick-num" aria-hidden="true">03</span>
+        <span class="quick-kicker">세금</span>
+        <strong class="quick-title">N잡·프리랜서 세금</strong>
+        <span class="quick-desc">3.3%→2.2% 원천징수 · 단순경비율 · 5월 종합소득세 신고 체크리스트</span>
+        <em class="quick-cta">프리랜서 종합소득세 가이드 →</em>
+      </a>
+      <a class="quick-card" href="posts/post_04.html">
+        <span class="quick-num" aria-hidden="true">04</span>
+        <span class="quick-kicker">보험</span>
+        <strong class="quick-title">건강보험료·4대보험</strong>
+        <span class="quick-desc">건강보험료 7.19% 동결 · 장기요양 13.90% 인상 · 보수외소득 2,000만 원 기준</span>
+        <em class="quick-cta">직장인 건강보험료 정리 →</em>
+      </a>
+      <a class="quick-card" href="posts/post_06.html">
+        <span class="quick-num" aria-hidden="true">05</span>
+        <span class="quick-kicker">청년</span>
+        <strong class="quick-title">청년·1인가구 지원금</strong>
+        <span class="quick-desc">청년미래적금 3차 · 청년월세 · 월세 세액공제 1,400만 원</span>
+        <em class="quick-cta">1인가구·청년 지원금 총정리 →</em>
+      </a>
+      <a class="quick-card" href="tools.html">
+        <span class="quick-num" aria-hidden="true">06</span>
+        <span class="quick-kicker">계산기</span>
+        <strong class="quick-title">무료 계산기 바로 쓰기</strong>
+        <span class="quick-desc">2027 실수령액 · 월세 세액공제 · 카드 황금비율 3종</span>
+        <em class="quick-cta">계산기 열기 →</em>
+      </a>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="posts">
     <div class="container">
       <div class="section-head">
         <div>
           <div class="section-kicker">All posts</div>
           <h2 class="section-title">글 목록</h2>
-          <p class="section-desc">카테고리로 골라 보거나, 궁금한 제도 이름으로 검색해 보세요.</p>
+          <p class="section-desc">카테고리 칩으로 골라 보거나, 상단 검색창(<kbd>/</kbd>)에서 글·영문 가이드·계산기를 한 번에 찾아보세요.</p>
         </div>
       </div>
 
-      <div class="toolbar" role="search">
-        <div class="search-box">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input class="search-input" id="postSearch" type="search" placeholder="검색: 월세, 건강보험료, ISA, 청년미래적금…" aria-label="글 검색" autocomplete="off">
-        </div>
+      <div class="toolbar" aria-label="카테고리 필터">
         <div class="filter-row">
-          <div class="chips" role="group" aria-label="카테고리 필터"><button class="chip is-active" type="button" data-filter="all" aria-pressed="true">전체</button><button class="chip" type="button" data-filter="연말정산" aria-pressed="false">연말정산</button><button class="chip" type="button" data-filter="2027 달라지는 것" aria-pressed="false">2027 달라지는 것</button><button class="chip" type="button" data-filter="부업·세금" aria-pressed="false">부업·세금</button></div>
+          <div class="chips" role="group" aria-label="카테고리 필터"><button class="chip is-active" type="button" data-filter="all" aria-pressed="true" aria-label="전체, 글 26편">전체 <span class="chip-count">26</span></button><button class="chip" type="button" data-filter="연말정산" aria-pressed="false" aria-label="연말정산, 글 3편">연말정산 <span class="chip-count">3</span></button><button class="chip" type="button" data-filter="2027 달라지는 것" aria-pressed="false" aria-label="2027 달라지는 것, 글 21편">2027 달라지는 것 <span class="chip-count">21</span></button><button class="chip" type="button" data-filter="부업·세금" aria-pressed="false" aria-label="부업·세금, 글 2편">부업·세금 <span class="chip-count">2</span></button></div>
           <span class="result-count" id="resultCount" aria-live="polite">전체 <strong>26</strong>편</span>
         </div>
       </div>
@@ -613,7 +682,7 @@
           <span class="card-more">읽기 →</span>
         </div>
       </article>
-        <div class="empty-state" id="emptyState" hidden><strong>조건에 맞는 글이 없습니다</strong>다른 검색어나 카테고리를 선택해 보세요.</div>
+        <div class="empty-state" id="emptyState" hidden><strong>조건에 맞는 글이 없습니다</strong>다른 카테고리를 선택해 보세요.</div>
       </div>
     </div>
   </section>
@@ -731,6 +800,40 @@
       <span>이 사이트의 글은 AI 작성 보조와 사람의 검수를 거쳐 작성됩니다.</span>
     </div>
   </footer>
-  <script src="assets/js/site.js" defer></script>
+  <div class="search-overlay" id="siteSearch" hidden>
+    <div class="search-dialog" role="dialog" aria-modal="true" aria-labelledby="siteSearchTitle">
+      <h2 class="sr-only" id="siteSearchTitle">사이트 통합 검색</h2>
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input class="search-field-input" id="siteSearchInput" type="search" placeholder="제목·키워드로 찾기 — 월세, 건보료, 연말정산…" aria-label="검색어 입력" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" id="searchClose" type="button" aria-label="검색 닫기"><span class="search-close-kbd" aria-hidden="true">Esc</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <p class="search-status" id="siteSearchStatus" aria-live="polite"></p>
+      <div class="search-results" id="siteSearchResults" role="listbox" aria-label="검색 결과" hidden></div>
+      <div class="search-empty" id="siteSearchEmpty" hidden>
+        <strong>검색 결과가 없어요.</strong>
+        <p>다른 검색어로 찾아보거나, 아래 추천 검색어를 눌러 보세요.</p>
+      </div>
+      <div class="search-suggest" id="siteSearchSuggest">
+        <span class="search-suggest-label" id="siteSearchSuggestLabel">자주 찾는 검색어</span>
+        <div class="search-chips">
+          <button class="search-chip" type="button" data-q="연말정산">연말정산</button>
+          <button class="search-chip" type="button" data-q="월세">월세</button>
+          <button class="search-chip" type="button" data-q="전세">전세</button>
+          <button class="search-chip" type="button" data-q="건보료">건보료</button>
+          <button class="search-chip" type="button" data-q="N잡">N잡</button>
+          <button class="search-chip" type="button" data-q="청년적금">청년적금</button>
+          <button class="search-chip" type="button" data-q="4대보험">4대보험</button>
+          <button class="search-chip" type="button" data-q="퇴직연금">퇴직연금</button>
+        </div>
+      </div>
+      <div class="search-foot" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> 이동</span><span><kbd>Enter</kbd> 열기</span><span><kbd>Esc</kbd> 닫기</span></div>
+    </div>
+  </div>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="맨 위로" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    <span class="back-to-top-text">맨 위로</span>
+  </button>
+  <script src="assets/js/site.js?v=20261230" defer></script>
 </body>
 </html>
