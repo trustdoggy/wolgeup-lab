@@ -6,12 +6,36 @@
     <atom:link href="https://trustdoggy.github.io/wolgeup-lab/rss.xml" rel="self" type="application/rss+xml"/>
     <description>연말정산·월세 세액공제·건강보험료·부업 세금·ISA·연금저축·IRP까지, 직장인이 월급 밖에서 마주치는 제도를 공개된 1차 출처와 기준일로 정리하는 블로그.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0900</lastBuildDate>
     <image>
       <url>https://trustdoggy.github.io/wolgeup-lab/assets/img/og-default.png</url>
       <title>월급 밖 연구소</title>
       <link>https://trustdoggy.github.io/wolgeup-lab/</link>
     </image>
+    <item>
+      <title>2027년 전세보증금 반환보증·임대차계약 특약 체크리스트 12선</title>
+      <link>https://trustdoggy.github.io/wolgeup-lab/posts/post_35.html</link>
+      <guid isPermaLink="true">https://trustdoggy.github.io/wolgeup-lab/posts/post_35.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0900</pubDate>
+      <category>2027 달라지는 것</category>
+      <description>2027년 1월 1일 신규 보증 신청분부터 HUG 전세반환보증과 HF 일반전세지킴보증의 전월세전환율이 6.5%에서 6.7%로 오릅니다. 반환보증은 HUG·HF·SGI 세 기관의 가입 조건과 보증료가 달라서, 계약서에 &quot;반환보증 가입 거절 시 해제&quot; 같은 특약을 어떻게 적느냐가 분쟁을 가릅니다. 실제로 계약서에 넣을 수 있는 특약 문구 12선과 독소 특약 3가지, 잔금일 다음 날까지 권리변동 금지가 필요한 이유(대항력은 다음 날 0시 발생), 임대차 신고 30일·임차권등기명령·전세사기피해자법 요건까지 1차 법령과 기관 안내로 정리했습니다. (기준일 2026-12-31)</description>
+    </item>
+    <item>
+      <title>2027년 청년도약계좌·청년미래적금·ISA 만기/갈아타기 비교 가이드</title>
+      <link>https://trustdoggy.github.io/wolgeup-lab/posts/post_34.html</link>
+      <guid isPermaLink="true">https://trustdoggy.github.io/wolgeup-lab/posts/post_34.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0900</pubDate>
+      <category>2027 달라지는 것</category>
+      <description>2027년에는 청년도약계좌 만기 도래 계좌가 없고(첫 만기 2028년 6월), 청년미래적금 3차 모집이 1분기에 열릴 예정이며, 1월 1일부터 생산적금융 ISA가 새로 시행됩니다. 일반 ISA는 연 2,000만 원·총 1억 원·3년 이상 그대로이고, 만기 후 60일 안에 연금저축·IRP로 옮기면 전환금액의 10%(최대 300만 원) 추가 세액공제를 받습니다. 2027년부터는 이 300만 원 한도가 3년 합산으로 바뀝니다. 세 상품의 만기·납입한도·기여금을 1차 법령과 금융위원회 자료로 비교하고, 지금 내 계좌에서 할 수 있는 선택을 정리했습니다. (기준일 2026-12-31)</description>
+    </item>
+    <item>
+      <title>2027년 연말정산 환급액 늘리는 월세·의료비·교육비 증빙 체크리스트</title>
+      <link>https://trustdoggy.github.io/wolgeup-lab/posts/post_33.html</link>
+      <guid isPermaLink="true">https://trustdoggy.github.io/wolgeup-lab/posts/post_33.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0900</pubDate>
+      <category>연말정산</category>
+      <description>2026년 귀속 연말정산은 2027년 1월 15일 홈택스 간소화 서비스가 열리기 전에 증빙을 모아 둔 사람이 환급액이 큽니다. 간소화 서비스가 자동으로 보여 주지 않는 월세 계좌이체·시력교정용 안경·산후조리원·교복·현장체험학습비·학원비 영수증과 의료비 누락 신고센터(1월 15~17일) 활용법, 월세 1,000만 원·의료비 700만 원·교육비 300/900만 원 한도와 제출 서류를 1차 자료로 정리했습니다. 2027년 1월에 낸 월세부터는 한도가 1,400만 원으로 오르지만 이번 연말정산에는 1,000만 원이 적용됩니다. (기준일 2026-12-31)</description>
+    </item>
     <item>
       <title>2027년 달라지는 건강보험료 총정리 — 직장·지역·보수 외 소득월액보험료 상한 4,715,790원(고시 제2026-280호)</title>
       <link>https://trustdoggy.github.io/wolgeup-lab/posts/post_32.html</link>
