@@ -13,6 +13,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://trustdoggy.github.io/wolgeup-lab/demo/budget-2027.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://trustdoggy.github.io/wolgeup-lab/about.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -79,6 +85,30 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_29.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_21.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_19.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_07.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_32.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -92,12 +122,6 @@
   </url>
   <url>
     <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_30.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_29.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -145,19 +169,7 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_21.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_20.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_19.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -224,12 +236,6 @@
   </url>
   <url>
     <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_08.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_07.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -320,7 +326,7 @@
   </url>
   <url>
     <loc>https://trustdoggy.github.io/wolgeup-lab/en/posts/en_post_08.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -332,7 +338,7 @@
   </url>
   <url>
     <loc>https://trustdoggy.github.io/wolgeup-lab/en/posts/en_post_10.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -350,25 +356,25 @@
   </url>
   <url>
     <loc>https://trustdoggy.github.io/wolgeup-lab/en/posts/en_post_13.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://trustdoggy.github.io/wolgeup-lab/en/posts/en_post_14.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://trustdoggy.github.io/wolgeup-lab/en/posts/en_post_15.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://trustdoggy.github.io/wolgeup-lab/en/posts/en_post_16.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
