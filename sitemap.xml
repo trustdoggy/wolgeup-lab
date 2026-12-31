@@ -163,6 +163,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_06.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_05.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -278,12 +284,6 @@
   </url>
   <url>
     <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_08.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://trustdoggy.github.io/wolgeup-lab/posts/post_06.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
