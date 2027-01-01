@@ -647,7 +647,10 @@ kbd {
 /* Related */
 .related { margin-top: 42px; }
 .related h2 { font-size: 18px; margin-bottom: 16px; }
-.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.related-more { margin-top: 14px; font-size: 14px; font-weight: 700; }
+.related-more a { color: var(--accent); text-decoration: none; }
+.related-more a:hover { text-decoration: underline; }
 .related-card {
   display: flex; flex-direction: column; gap: 8px; padding: 18px 20px;
   background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
@@ -807,7 +810,7 @@ kbd {
 /* ---------- Footer ---------- */
 .site-footer { background: var(--footer-bg); color: var(--footer-text); margin-top: 40px; }
 .footer-grid {
-  display: grid; grid-template-columns: 1.4fr 1fr 1.2fr; gap: 36px;
+  display: grid; grid-template-columns: 1.25fr .85fr 1fr 1.1fr; gap: 28px;
   padding: 46px 22px 30px;
 }
 .footer-grid h3 { font-size: 12.5px; letter-spacing: .12em; text-transform: uppercase; color: #e4bf6e; margin-bottom: 12px; font-weight: 800; }

@@ -1,0 +1,429 @@
+{
+  "entries": {
+    "about.html": {
+      "hash": "522af3a1e693a3cd",
+      "lastmod": "2027-01-01"
+    },
+    "demo/budget-2027.html": {
+      "hash": "9a51afdb330788aa",
+      "lastmod": "2027-01-01"
+    },
+    "ebook.html": {
+      "hash": "d75dc1f7ef404bdc",
+      "lastmod": "2027-01-01"
+    },
+    "en/index.html": {
+      "hash": "44e12a3532dc7ef2",
+      "lastmod": "2027-01-01"
+    },
+    "en/posts/en_post_01.html": {
+      "hash": "1a9c97b4032cd1aa",
+      "lastmod": "2026-12-28"
+    },
+    "en/posts/en_post_02.html": {
+      "hash": "040108b6166a91e3",
+      "lastmod": "2026-12-28"
+    },
+    "en/posts/en_post_03.html": {
+      "hash": "68aafe863ee33982",
+      "lastmod": "2026-12-28"
+    },
+    "en/posts/en_post_04.html": {
+      "hash": "ec44b75aa0fc863e",
+      "lastmod": "2026-12-29"
+    },
+    "en/posts/en_post_05.html": {
+      "hash": "71a3190e96255d60",
+      "lastmod": "2026-12-29"
+    },
+    "en/posts/en_post_06.html": {
+      "hash": "d6f37df4b215aaf9",
+      "lastmod": "2026-12-29"
+    },
+    "en/posts/en_post_07.html": {
+      "hash": "8841bdc923dade65",
+      "lastmod": "2026-12-29"
+    },
+    "en/posts/en_post_08.html": {
+      "hash": "82571104cf5d89e5",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_09.html": {
+      "hash": "acbf8b7d3df6290c",
+      "lastmod": "2026-12-29"
+    },
+    "en/posts/en_post_10.html": {
+      "hash": "910c3d84acf5c319",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_11.html": {
+      "hash": "bef15aa3abdbb5db",
+      "lastmod": "2026-12-30"
+    },
+    "en/posts/en_post_12.html": {
+      "hash": "d8a97b1a6b7d204a",
+      "lastmod": "2026-12-30"
+    },
+    "en/posts/en_post_13.html": {
+      "hash": "2675172edb3731c6",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_14.html": {
+      "hash": "e4fc43ee502adb85",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_15.html": {
+      "hash": "377c25d709cbb930",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_16.html": {
+      "hash": "8212cf3dd7f3ff57",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_17.html": {
+      "hash": "d95ec5ef17257c4e",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_18.html": {
+      "hash": "3f4bcc40deda1fb5",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_19.html": {
+      "hash": "fb415063d719570f",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_20.html": {
+      "hash": "3ef710ca6165ddb5",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_21.html": {
+      "hash": "e720f2cee21d5371",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_22.html": {
+      "hash": "a8125aad6df6c992",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_23.html": {
+      "hash": "9ed9161638cfcbaf",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_24.html": {
+      "hash": "dc6d7a63fd10a86a",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_25.html": {
+      "hash": "350a2aca32fa653f",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_26.html": {
+      "hash": "16d05bb3a7d33745",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_27.html": {
+      "hash": "a8c69cc7f529f66a",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_28.html": {
+      "hash": "085924df85a3fb1b",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_29.html": {
+      "hash": "969bc3451708f2bc",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_30.html": {
+      "hash": "bc147815d24a88a9",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_31.html": {
+      "hash": "c23f91708539af03",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_32.html": {
+      "hash": "d9f791123e29b178",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_33.html": {
+      "hash": "fa383f3af4d3f255",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_34.html": {
+      "hash": "86826dca6ffc7c18",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_35.html": {
+      "hash": "09a9200d59315da1",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_36.html": {
+      "hash": "b9517cfb8cc19fc3",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_37.html": {
+      "hash": "90ffab994585590f",
+      "lastmod": "2026-12-31"
+    },
+    "en/posts/en_post_38.html": {
+      "hash": "8ac6875f58ca2034",
+      "lastmod": "2027-01-01"
+    },
+    "en/posts/en_post_39.html": {
+      "hash": "39ffd164015922f7",
+      "lastmod": "2027-01-01"
+    },
+    "en/posts/en_post_40.html": {
+      "hash": "c83522ebd5e4d94e",
+      "lastmod": "2027-01-01"
+    },
+    "en/posts/en_post_41.html": {
+      "hash": "98fdfb017fb18c2b",
+      "lastmod": "2027-01-01"
+    },
+    "en/posts/en_post_42.html": {
+      "hash": "1cf041ea02fc7450",
+      "lastmod": "2027-01-01"
+    },
+    "index.html": {
+      "hash": "be4fb79dc7e4caf8",
+      "lastmod": "2027-01-01"
+    },
+    "posts/post_01.html": {
+      "hash": "1e94188f0266781d",
+      "lastmod": "2026-12-28"
+    },
+    "posts/post_02.html": {
+      "hash": "0e8aed82035aac30",
+      "lastmod": "2026-12-28"
+    },
+    "posts/post_03.html": {
+      "hash": "28084c8bbe32a8d8",
+      "lastmod": "2026-12-28"
+    },
+    "posts/post_04.html": {
+      "hash": "9b4f05aaf1fc3662",
+      "lastmod": "2026-12-28"
+    },
+    "posts/post_05.html": {
+      "hash": "7106dbc7a43eeb30",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_06.html": {
+      "hash": "845b9e85b12b4177",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_07.html": {
+      "hash": "d23233c70cca73d7",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_08.html": {
+      "hash": "e8e087200c1aab35",
+      "lastmod": "2026-12-28"
+    },
+    "posts/post_09.html": {
+      "hash": "619fe871692f0b11",
+      "lastmod": "2026-12-28"
+    },
+    "posts/post_10.html": {
+      "hash": "2a875095bce61ac7",
+      "lastmod": "2026-12-29"
+    },
+    "posts/post_11.html": {
+      "hash": "338d15ea13e7a181",
+      "lastmod": "2026-12-29"
+    },
+    "posts/post_12.html": {
+      "hash": "e9c069eb6a40befb",
+      "lastmod": "2026-12-29"
+    },
+    "posts/post_13.html": {
+      "hash": "447465212c91346e",
+      "lastmod": "2026-12-29"
+    },
+    "posts/post_14.html": {
+      "hash": "e74908c192c8b5fc",
+      "lastmod": "2026-12-29"
+    },
+    "posts/post_15.html": {
+      "hash": "8b80c04e049bf5e0",
+      "lastmod": "2026-12-29"
+    },
+    "posts/post_16.html": {
+      "hash": "93009e9d80747752",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_17.html": {
+      "hash": "784ce6f04bdaad56",
+      "lastmod": "2026-12-29"
+    },
+    "posts/post_18.html": {
+      "hash": "161ca23b2f36466b",
+      "lastmod": "2026-12-29"
+    },
+    "posts/post_19.html": {
+      "hash": "7c67a3d814a1b306",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_20.html": {
+      "hash": "7f8d58a0cf5ab4ee",
+      "lastmod": "2026-12-29"
+    },
+    "posts/post_21.html": {
+      "hash": "b949b3417b5b5112",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_22.html": {
+      "hash": "37d9c059e4555cc2",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_23.html": {
+      "hash": "e077724d9b38d978",
+      "lastmod": "2026-12-30"
+    },
+    "posts/post_24.html": {
+      "hash": "69cc5a7ac8b8edb7",
+      "lastmod": "2026-12-30"
+    },
+    "posts/post_25.html": {
+      "hash": "45bf643afb78bd34",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_26.html": {
+      "hash": "4c53ba50cde1fb3b",
+      "lastmod": "2026-12-30"
+    },
+    "posts/post_27.html": {
+      "hash": "a683f4b4b16fd4d8",
+      "lastmod": "2026-12-30"
+    },
+    "posts/post_28.html": {
+      "hash": "b4f38367357bc475",
+      "lastmod": "2026-12-30"
+    },
+    "posts/post_29.html": {
+      "hash": "f908b3debaff8d8c",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_30.html": {
+      "hash": "37fb3c8018820420",
+      "lastmod": "2026-12-30"
+    },
+    "posts/post_31.html": {
+      "hash": "91979dac0c1a6743",
+      "lastmod": "2026-12-30"
+    },
+    "posts/post_32.html": {
+      "hash": "bf0116b336dd7dee",
+      "lastmod": "2026-12-30"
+    },
+    "posts/post_33.html": {
+      "hash": "cdd74bc35bb2dde4",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_34.html": {
+      "hash": "02fab2ffda95a8d4",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_35.html": {
+      "hash": "4f9e1758f0e01327",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_36.html": {
+      "hash": "da4807fe24fdab10",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_37.html": {
+      "hash": "3824d03f57659870",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_38.html": {
+      "hash": "1833b9083ef1a664",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_39.html": {
+      "hash": "25fa727d4f6be310",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_40.html": {
+      "hash": "ff4dd38b0fe06215",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_41.html": {
+      "hash": "cb3aea40732e9055",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_42.html": {
+      "hash": "74205316f6ea13a0",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_43.html": {
+      "hash": "a5e3e9ca08aa44f9",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_44.html": {
+      "hash": "9f43c41b33fa95ff",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_45.html": {
+      "hash": "f67707cf881c2a82",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_46.html": {
+      "hash": "ed4cc2dec49cbb11",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_47.html": {
+      "hash": "f73ad2998a14b54a",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_48.html": {
+      "hash": "ac262ad91ba61d11",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_49.html": {
+      "hash": "b0564a7e69017a78",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_50.html": {
+      "hash": "6951db5534bba715",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_51.html": {
+      "hash": "4648fc4f21ffe796",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_52.html": {
+      "hash": "eca70cef588b2929",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_53.html": {
+      "hash": "34229efbb9ffc160",
+      "lastmod": "2026-12-31"
+    },
+    "posts/post_54.html": {
+      "hash": "6b48bfbe79631ed4",
+      "lastmod": "2027-01-01"
+    },
+    "posts/post_55.html": {
+      "hash": "663ea9d1018791aa",
+      "lastmod": "2027-01-01"
+    },
+    "posts/post_56.html": {
+      "hash": "a91bde2ee5c66a69",
+      "lastmod": "2027-01-01"
+    },
+    "posts/post_57.html": {
+      "hash": "a4aa82b84a1fb947",
+      "lastmod": "2027-01-01"
+    },
+    "posts/post_58.html": {
+      "hash": "756ed7e55f802574",
+      "lastmod": "2027-01-01"
+    },
+    "tools.html": {
+      "hash": "97ea5c8b9cf01d2a",
+      "lastmod": "2027-01-01"
+    }
+  },
+  "version": 1
+}
