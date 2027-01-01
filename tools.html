@@ -31,7 +31,7 @@
   <meta name="twitter:image" content="https://trustdoggy.github.io/wolgeup-lab/assets/img/og-default.png">
   <meta name="twitter:image:alt" content="무료 계산기 3종 — 2027 월급 실수령액·월세 세액공제·카드 황금비율">
   <script>(function(){try{var t=localStorage.getItem('mlab-theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
-  <link rel="stylesheet" href="assets/css/style.css?v=20261230">
+  <link rel="stylesheet" href="assets/css/style.css?v=20270101">
   <meta name="google-site-verification" content="4wPekOCECO5GsYiS_06YfCQ1KUScoghZmuY3L2UYrt0">
   <meta name="naver-site-verification" content="df8305f219029b2225dfff6e9282e4f2547264e3" />
   
@@ -145,12 +145,84 @@
 }
   </script>
 
-  <link rel="stylesheet" href="assets/css/tools.css?v=20261228">
+  <link rel="stylesheet" href="assets/css/tools.css?v=20270101">
   <script defer src="assets/js/tools.js?v=20261228"></script>
 
 </head>
 <body class="page-tools" data-root="">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <!-- NEWYEAR27 40% 상단 띠배너 — 2027-01-08 16:59 KST 만료. 만료 시 자동 숨김(아래 스크립트), 닫기는 sessionStorage에만 기억 -->
+  <aside class="promo-bar" id="promoBar" data-promo-expires="2027-01-08T16:59:00+09:00" role="region" aria-label="새해 할인 안내">
+    <div class="container promo-bar-inner">
+      <p class="promo-bar-text">새해 첫 주 <strong>40% 할인</strong> <span class="promo-bar-until">(~1/8 16:59 KST)</span><span class="promo-bar-dot" aria-hidden="true">·</span>코드 <code class="promo-code">NEWYEAR27</code><span class="promo-bar-dot" aria-hidden="true">·</span><span class="promo-bar-prices">$3.99→$2.39 / $5.99→$3.59</span></p>
+      <span class="promo-bar-actions">
+        <button type="button" class="promo-btn promo-btn-gold" data-copy-code="NEWYEAR27" data-copied-label="복사됨 ✓">코드 복사</button>
+        <a class="promo-btn promo-btn-line" href="https://trustywoof.gumroad.com/" target="_blank" rel="noopener">상점 보기 →</a>
+      </span>
+      <button type="button" class="promo-close" id="promoClose" aria-label="할인 배너 닫기" title="닫기">×</button>
+    </div>
+  </aside>
+  <script>
+  (function () {
+    var CODE = "NEWYEAR27", EXPIRES = Date.parse("2027-01-08T16:59:00+09:00");
+    var isEn = (document.documentElement.lang || "").toLowerCase().indexOf("en") === 0;
+    function hide(el) { if (el) { el.hidden = true; el.style.display = "none"; } }
+    var expired = Date.now() > EXPIRES;
+    var bar = document.getElementById("promoBar");
+    if (bar) {
+      var closed = false;
+      try { closed = sessionStorage.getItem("mlab-promo-newyear27") === "1"; } catch (e) {}
+      if (expired || closed) hide(bar);
+      else {
+        var closeBtn = document.getElementById("promoClose");
+        if (closeBtn) closeBtn.addEventListener("click", function () {
+          try { sessionStorage.setItem("mlab-promo-newyear27", "1"); } catch (e) {}
+          hide(bar);
+        });
+      }
+    }
+    if (expired) {
+      var hideAll = function () {
+        var promos = document.querySelectorAll("[data-promo-expires]");
+        for (var i = 0; i < promos.length; i++) hide(promos[i]);
+      };
+      hideAll();
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", hideAll);
+      return;
+    }
+    var live = document.createElement("span");
+    live.className = "sr-only"; live.setAttribute("role", "status"); live.setAttribute("aria-live", "polite");
+    document.body.appendChild(live);
+    document.addEventListener("click", function (ev) {
+      var btn = ev.target && ev.target.closest ? ev.target.closest("[data-copy-code]") : null;
+      if (!btn) return;
+      var code = btn.getAttribute("data-copy-code") || CODE;
+      if (!btn.hasAttribute("data-label")) btn.setAttribute("data-label", btn.textContent);
+      var restore = btn.getAttribute("data-label");
+      var done = btn.getAttribute("data-copied-label") || (isEn ? "Copied ✓" : "복사됨 ✓");
+      var finish = function (ok) {
+        btn.textContent = ok ? done : code;
+        btn.classList.toggle("is-copied", !!ok);
+        live.textContent = ok ? (isEn ? "Code copied: " + code : "할인 코드가 복사되었습니다: " + code) : (isEn ? "Copy failed. Code: " + code : "복사에 실패했습니다. 코드: " + code);
+        clearTimeout(btn._copyTimer);
+        btn._copyTimer = setTimeout(function () { btn.textContent = restore; btn.classList.remove("is-copied"); }, 1800);
+      };
+      var fallback = function () {
+        try {
+          var ta = document.createElement("textarea");
+          ta.value = code; ta.setAttribute("readonly", "");
+          ta.style.position = "fixed"; ta.style.top = "-1000px"; ta.style.opacity = "0";
+          document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, code.length);
+          var ok = document.execCommand("copy");
+          document.body.removeChild(ta); finish(ok);
+        } catch (e) { finish(false); }
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(function () { finish(true); }, fallback);
+      } else fallback();
+    });
+  })();
+  </script>
   <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
   <header class="site-header">
     <div class="container header-inner">
@@ -276,6 +348,23 @@
         </div>
       </div>
 
+      <!-- 계산 결과 직결 CTA · NEWYEAR27 40% (~2027-01-08 16:59 KST) -->
+      <aside class="calc-cta" data-promo-expires="2027-01-08T16:59:00+09:00" aria-labelledby="calcCtaTitle1">
+        <div class="calc-cta-head">
+          <p class="calc-cta-kicker">NEW YEAR 40% · ~2027-01-08 16:59 KST</p>
+          <h3 class="calc-cta-title" id="calcCtaTitle1">이 계산을 매달 자동으로 — 2027 유료 키트 3종</h3>
+        </div>
+        <ul class="calc-cta-list">
+          <li><a href="https://trustywoof.gumroad.com/l/korea-2027-paycheck-tax-rent-calculator-kit?offer_code=NEWYEAR27" target="_blank" rel="noopener"><span class="calc-cta-name">2027 월급·세금·월세 자동계산기 키트<small>엑셀 + 오프라인 앱</small></span><span class="calc-cta-price"><s>$3.99</s><strong>$2.39</strong><span class="calc-cta-go" aria-hidden="true">→</span></span></a></li>
+          <li><a href="https://trustywoof.gumroad.com/l/korea-2027-budget-savings-tax-planner?offer_code=NEWYEAR27" target="_blank" rel="noopener"><span class="calc-cta-name">2027 스마트 예산·저축·절세 플래너<small>수식 666개 + PDF</small></span><span class="calc-cta-price"><s>$5.99</s><strong>$3.59</strong><span class="calc-cta-go" aria-hidden="true">→</span></span></a></li>
+          <li><a href="https://trustywoof.gumroad.com/l/korea-salary-tax-rent-manual-2027-ko?offer_code=NEWYEAR27" target="_blank" rel="noopener"><span class="calc-cta-name">2027 직장인 월급·세금·월세 방어 매뉴얼<small>A4 25쪽 PDF</small></span><span class="calc-cta-price"><s>$5.99</s><strong>$3.59</strong><span class="calc-cta-go" aria-hidden="true">→</span></span></a></li>
+        </ul>
+        <div class="calc-cta-foot">
+          <button type="button" class="calc-cta-copy" data-copy-code="NEWYEAR27" data-copied-label="복사됨 ✓">NEWYEAR27 복사</button>
+          <p class="calc-cta-note">링크에 할인 코드가 미리 적용됩니다 · 결제창에 <code>NEWYEAR27</code>가 없으면 직접 입력하세요 · 2027-01-08 16:59(KST)까지</p>
+        </div>
+      </aside>
+
       <div class="calc-notes">
         <h3>2027년 적용 요율과 계산 가정</h3>
         <ul>
@@ -383,6 +472,23 @@
           </div>
         </div>
       </div>
+
+      <!-- 계산 결과 직결 CTA · NEWYEAR27 40% (~2027-01-08 16:59 KST) -->
+      <aside class="calc-cta" data-promo-expires="2027-01-08T16:59:00+09:00" aria-labelledby="calcCtaTitle2">
+        <div class="calc-cta-head">
+          <p class="calc-cta-kicker">NEW YEAR 40% · ~2027-01-08 16:59 KST</p>
+          <h3 class="calc-cta-title" id="calcCtaTitle2">이 계산을 매달 자동으로 — 2027 유료 키트 3종</h3>
+        </div>
+        <ul class="calc-cta-list">
+          <li><a href="https://trustywoof.gumroad.com/l/korea-2027-paycheck-tax-rent-calculator-kit?offer_code=NEWYEAR27" target="_blank" rel="noopener"><span class="calc-cta-name">2027 월급·세금·월세 자동계산기 키트<small>엑셀 + 오프라인 앱</small></span><span class="calc-cta-price"><s>$3.99</s><strong>$2.39</strong><span class="calc-cta-go" aria-hidden="true">→</span></span></a></li>
+          <li><a href="https://trustywoof.gumroad.com/l/korea-2027-budget-savings-tax-planner?offer_code=NEWYEAR27" target="_blank" rel="noopener"><span class="calc-cta-name">2027 스마트 예산·저축·절세 플래너<small>수식 666개 + PDF</small></span><span class="calc-cta-price"><s>$5.99</s><strong>$3.59</strong><span class="calc-cta-go" aria-hidden="true">→</span></span></a></li>
+          <li><a href="https://trustywoof.gumroad.com/l/korea-salary-tax-rent-manual-2027-ko?offer_code=NEWYEAR27" target="_blank" rel="noopener"><span class="calc-cta-name">2027 직장인 월급·세금·월세 방어 매뉴얼<small>A4 25쪽 PDF</small></span><span class="calc-cta-price"><s>$5.99</s><strong>$3.59</strong><span class="calc-cta-go" aria-hidden="true">→</span></span></a></li>
+        </ul>
+        <div class="calc-cta-foot">
+          <button type="button" class="calc-cta-copy" data-copy-code="NEWYEAR27" data-copied-label="복사됨 ✓">NEWYEAR27 복사</button>
+          <p class="calc-cta-note">링크에 할인 코드가 미리 적용됩니다 · 결제창에 <code>NEWYEAR27</code>가 없으면 직접 입력하세요 · 2027-01-08 16:59(KST)까지</p>
+        </div>
+      </aside>
 
       <div class="checklist-card">
         <h3>자격 체크리스트 — 6가지를 모두 충족해야 받습니다</h3>
@@ -523,6 +629,23 @@
         <p class="alloc-compare" id="cardCompare">같은 지출을 전부 신용카드로 썼다면 1,500,000원 — 추천 배분으로 1,800,000원을 더 돌려받습니다.</p>
         <p class="alloc-message" id="cardMessage" hidden></p>
       </div>
+
+      <!-- 계산 결과 직결 CTA · NEWYEAR27 40% (~2027-01-08 16:59 KST) -->
+      <aside class="calc-cta" data-promo-expires="2027-01-08T16:59:00+09:00" aria-labelledby="calcCtaTitle3">
+        <div class="calc-cta-head">
+          <p class="calc-cta-kicker">NEW YEAR 40% · ~2027-01-08 16:59 KST</p>
+          <h3 class="calc-cta-title" id="calcCtaTitle3">이 계산을 매달 자동으로 — 2027 유료 키트 3종</h3>
+        </div>
+        <ul class="calc-cta-list">
+          <li><a href="https://trustywoof.gumroad.com/l/korea-2027-paycheck-tax-rent-calculator-kit?offer_code=NEWYEAR27" target="_blank" rel="noopener"><span class="calc-cta-name">2027 월급·세금·월세 자동계산기 키트<small>엑셀 + 오프라인 앱</small></span><span class="calc-cta-price"><s>$3.99</s><strong>$2.39</strong><span class="calc-cta-go" aria-hidden="true">→</span></span></a></li>
+          <li><a href="https://trustywoof.gumroad.com/l/korea-2027-budget-savings-tax-planner?offer_code=NEWYEAR27" target="_blank" rel="noopener"><span class="calc-cta-name">2027 스마트 예산·저축·절세 플래너<small>수식 666개 + PDF</small></span><span class="calc-cta-price"><s>$5.99</s><strong>$3.59</strong><span class="calc-cta-go" aria-hidden="true">→</span></span></a></li>
+          <li><a href="https://trustywoof.gumroad.com/l/korea-salary-tax-rent-manual-2027-ko?offer_code=NEWYEAR27" target="_blank" rel="noopener"><span class="calc-cta-name">2027 직장인 월급·세금·월세 방어 매뉴얼<small>A4 25쪽 PDF</small></span><span class="calc-cta-price"><s>$5.99</s><strong>$3.59</strong><span class="calc-cta-go" aria-hidden="true">→</span></span></a></li>
+        </ul>
+        <div class="calc-cta-foot">
+          <button type="button" class="calc-cta-copy" data-copy-code="NEWYEAR27" data-copied-label="복사됨 ✓">NEWYEAR27 복사</button>
+          <p class="calc-cta-note">링크에 할인 코드가 미리 적용됩니다 · 결제창에 <code>NEWYEAR27</code>가 없으면 직접 입력하세요 · 2027-01-08 16:59(KST)까지</p>
+        </div>
+      </aside>
 
       <div class="calc-notes">
         <h3>2027년 사용분 규칙 (2028년 초 연말정산)</h3>

@@ -889,7 +889,7 @@ kbd {
 }
 
 @media print {
-  .site-header, .site-footer, .toc-desktop, .toc-mobile, .post-nav, .related, .cta-box, .progress-bar, .theme-toggle, .back-to-top, .search-overlay, .site-search-btn, .quickstart { display: none !important; }
+  .site-header, .site-footer, .toc-desktop, .toc-mobile, .post-nav, .related, .cta-box, .progress-bar, .theme-toggle, .back-to-top, .search-overlay, .site-search-btn, .quickstart, .promo-bar { display: none !important; }
   body { background: #fff; color: #000; }
   .post-layout { display: block; padding: 0; }
   .article { max-width: none; }
@@ -1172,4 +1172,54 @@ body.search-open { overflow: hidden; }
   .site-search-btn { width: 38px; height: 38px; margin-left: 0; }
   .back-to-top { right: 14px; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); width: 44px; padding: 0; }
   .back-to-top-text { display: none; }
+}
+
+/* ---------- New Year promo strip (NEWYEAR27 40% · expires 2027-01-08 16:59 KST) ---------- */
+.promo-bar {
+  background: linear-gradient(90deg, #0c2135 0%, #10364a 55%, #0f4a4b 100%);
+  color: #eef5f7; border-bottom: 1px solid rgba(217, 178, 94, .35);
+  font-size: 13.5px; line-height: 1.5;
+}
+.promo-bar[hidden] { display: none !important; }
+.promo-bar-inner {
+  position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: 6px 14px; padding: 9px 54px 9px 22px; text-align: center;
+}
+.promo-bar-text { margin: 0; color: #dbe7ee; }
+.promo-bar-text strong { color: #fff; font-weight: 800; }
+.promo-bar-until { color: #b9cbd6; }
+.promo-bar-dot { margin: 0 6px; color: #7f9aab; }
+.promo-code {
+  font-family: var(--font-mono); font-size: .96em; font-weight: 800; letter-spacing: .04em;
+  color: #f3d48c; background: rgba(217, 178, 94, .16);
+  border: 1px dashed rgba(217, 178, 94, .55); border-radius: 7px; padding: 1px 7px;
+}
+.promo-bar-prices { color: #e9f1f5; font-weight: 700; white-space: nowrap; }
+.promo-bar-prices a { color: #f3d48c; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+.promo-bar-prices a:hover { color: #ffe3a3; }
+.promo-bar-actions { display: inline-flex; align-items: center; gap: 8px; }
+.promo-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  font: inherit; font-size: 12.5px; font-weight: 800; line-height: 1;
+  padding: 7px 12px; border-radius: 999px; border: 1px solid transparent; cursor: pointer;
+  text-decoration: none; white-space: nowrap;
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+}
+.promo-btn:hover { text-decoration: none; }
+.promo-btn-gold { background: #e4bf6e; color: #221803; }
+.promo-btn-gold:hover { background: #f0cf85; color: #221803; }
+.promo-btn-gold.is-copied { background: #6ee0d2; color: #06201d; }
+.promo-btn-line { border-color: rgba(255, 255, 255, .42); color: #fff; background: transparent; }
+.promo-btn-line:hover { background: rgba(255, 255, 255, .12); color: #fff; }
+.promo-close {
+  position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+  width: 30px; height: 30px; border: 0; border-radius: 8px; background: transparent;
+  color: #9fb4c2; font-size: 20px; line-height: 1; cursor: pointer;
+}
+.promo-close:hover { color: #fff; background: rgba(255, 255, 255, .12); }
+@media (max-width: 760px) {
+  .promo-bar { font-size: 12.5px; }
+  .promo-bar-inner { padding: 8px 40px 9px 14px; gap: 6px 10px; }
+  .promo-bar-dot { margin: 0 3px; }
+  .promo-close { right: 6px; width: 28px; height: 28px; font-size: 18px; }
 }

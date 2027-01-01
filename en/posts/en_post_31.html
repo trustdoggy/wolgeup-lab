@@ -31,7 +31,7 @@
   <meta name="twitter:image" content="https://trustdoggy.github.io/wolgeup-lab/assets/img/og-default.png">
   <meta name="twitter:image:alt" content="Salary Lab Korea (EN) — Korea Earned Income Tax Credit (EITC) &amp; Low-Income Support Guide 2027: New Income Limits, Maximum Pa">
   <script>(function(){try{var t=localStorage.getItem('mlab-theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
-  <link rel="stylesheet" href="../../assets/css/style.css?v=20261230">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=20270101">
   <meta name="google-site-verification" content="4wPekOCECO5GsYiS_06YfCQ1KUScoghZmuY3L2UYrt0">
   <meta name="naver-site-verification" content="df8305f219029b2225dfff6e9282e4f2547264e3" />
   
@@ -131,6 +131,78 @@
 </head>
 <body class="page-post page-en" data-root="../../">
   <a class="skip-link" href="#main">Skip to content</a>
+  <!-- NEWYEAR27 40% top strip — expires 2027-01-08 16:59 KST. Auto-hides after expiry (script below); dismissal is stored in sessionStorage only -->
+  <aside class="promo-bar" id="promoBar" data-promo-expires="2027-01-08T16:59:00+09:00" role="region" aria-label="New Year discount">
+    <div class="container promo-bar-inner">
+      <p class="promo-bar-text">New Year <strong>40% Off</strong> <span class="promo-bar-until">(ends Jan 8, 16:59 KST)</span><span class="promo-bar-dot" aria-hidden="true">·</span>Code <code class="promo-code">NEWYEAR27</code><span class="promo-bar-dot" aria-hidden="true">·</span><span class="promo-bar-prices"><a href="https://trustywoof.gumroad.com/l/korea-expat-complete-kit-2027?offer_code=NEWYEAR27" target="_blank" rel="noopener">$19.99 Bundle → $11.99</a></span></p>
+      <span class="promo-bar-actions">
+        <button type="button" class="promo-btn promo-btn-gold" data-copy-code="NEWYEAR27" data-copied-label="Copied ✓">Copy Code</button>
+        <a class="promo-btn promo-btn-line" href="https://trustywoof.gumroad.com/" target="_blank" rel="noopener">Shop Now →</a>
+      </span>
+      <button type="button" class="promo-close" id="promoClose" aria-label="Dismiss discount banner" title="Close">×</button>
+    </div>
+  </aside>
+  <script>
+  (function () {
+    var CODE = "NEWYEAR27", EXPIRES = Date.parse("2027-01-08T16:59:00+09:00");
+    var isEn = (document.documentElement.lang || "").toLowerCase().indexOf("en") === 0;
+    function hide(el) { if (el) { el.hidden = true; el.style.display = "none"; } }
+    var expired = Date.now() > EXPIRES;
+    var bar = document.getElementById("promoBar");
+    if (bar) {
+      var closed = false;
+      try { closed = sessionStorage.getItem("mlab-promo-newyear27") === "1"; } catch (e) {}
+      if (expired || closed) hide(bar);
+      else {
+        var closeBtn = document.getElementById("promoClose");
+        if (closeBtn) closeBtn.addEventListener("click", function () {
+          try { sessionStorage.setItem("mlab-promo-newyear27", "1"); } catch (e) {}
+          hide(bar);
+        });
+      }
+    }
+    if (expired) {
+      var hideAll = function () {
+        var promos = document.querySelectorAll("[data-promo-expires]");
+        for (var i = 0; i < promos.length; i++) hide(promos[i]);
+      };
+      hideAll();
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", hideAll);
+      return;
+    }
+    var live = document.createElement("span");
+    live.className = "sr-only"; live.setAttribute("role", "status"); live.setAttribute("aria-live", "polite");
+    document.body.appendChild(live);
+    document.addEventListener("click", function (ev) {
+      var btn = ev.target && ev.target.closest ? ev.target.closest("[data-copy-code]") : null;
+      if (!btn) return;
+      var code = btn.getAttribute("data-copy-code") || CODE;
+      if (!btn.hasAttribute("data-label")) btn.setAttribute("data-label", btn.textContent);
+      var restore = btn.getAttribute("data-label");
+      var done = btn.getAttribute("data-copied-label") || (isEn ? "Copied ✓" : "복사됨 ✓");
+      var finish = function (ok) {
+        btn.textContent = ok ? done : code;
+        btn.classList.toggle("is-copied", !!ok);
+        live.textContent = ok ? (isEn ? "Code copied: " + code : "할인 코드가 복사되었습니다: " + code) : (isEn ? "Copy failed. Code: " + code : "복사에 실패했습니다. 코드: " + code);
+        clearTimeout(btn._copyTimer);
+        btn._copyTimer = setTimeout(function () { btn.textContent = restore; btn.classList.remove("is-copied"); }, 1800);
+      };
+      var fallback = function () {
+        try {
+          var ta = document.createElement("textarea");
+          ta.value = code; ta.setAttribute("readonly", "");
+          ta.style.position = "fixed"; ta.style.top = "-1000px"; ta.style.opacity = "0";
+          document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, code.length);
+          var ok = document.execCommand("copy");
+          document.body.removeChild(ta); finish(ok);
+        } catch (e) { finish(false); }
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(function () { finish(true); }, fallback);
+      } else fallback();
+    });
+  })();
+  </script>
   <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
   <header class="site-header">
     <div class="container header-inner">
